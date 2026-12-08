@@ -1,5 +1,7 @@
 # IOC Triage Bot
 
+[![CI](https://github.com/Jait-123/ioc-triage-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/Jait-123/ioc-triage-bot/actions/workflows/ci.yml)
+
 🇬🇧 [English version](README.md)
 
 Bot de Telegram para el **triage rápido de indicadores de compromiso (IOCs)**. Envías una IP, un dominio, una URL o un hash y recibes en segundos un veredicto con evidencia de **VirusTotal** y **AbuseIPDB**, sin abrir varias webs.
