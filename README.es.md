@@ -1,6 +1,6 @@
 # IOC Triage Bot
 
-[![CI](https://github.com/Jait-123/ioc-triage-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/Jait-123/ioc-triage-bot/actions/workflows/ci.yml)
+[![CI](https://github.com/Jait-123/ioc-triage-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/Jait-123/ioc-triage-bot/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 🇬🇧 [English version](README.md)
 
@@ -162,3 +162,7 @@ python -m pytest -q
 ## Autor
 
 Luis Jair Santa Cruz, estudiante de Ingeniería de Sistemas Computacionales (UPN, Lima).
+
+## Licencia
+
+[MIT](LICENSE) © 2026 Luis Jair Santa Cruz
