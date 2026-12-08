@@ -1,5 +1,7 @@
 # IOC Triage Bot
 
+[![CI](https://github.com/Jait-123/ioc-triage-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/Jait-123/ioc-triage-bot/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 🇪🇸 [Versión en español](README.es.md)
 
 A Telegram bot for **fast triage of indicators of compromise (IOCs)**. Send it an IP address, a domain, a URL or a hash and within seconds you get a verdict backed by evidence from **VirusTotal** and **AbuseIPDB**, without opening several websites.
@@ -162,3 +164,7 @@ python -m pytest -q
 ## Author
 
 Luis Jair Santa Cruz, Computer Systems Engineering student (Universidad Privada del Norte, Lima, Peru).
+
+## License
+
+[MIT](LICENSE) © 2026 Luis Jair Santa Cruz
